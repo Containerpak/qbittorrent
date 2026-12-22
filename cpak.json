@@ -4,7 +4,7 @@
   "name": "qBittorrent",
   "description": "Download and share files with BitTorrent.",
   "version": "5.1.4",
-  "image": "ghcr.io/containerpak/qbittorrent@sha256:ce9a6ddf4c6ab68b59b12336c5be0e122faf412163fdc322351d84353bffe223",
+  "image": "ghcr.io/containerpak/qbittorrent@sha256:791d19ceebc07ad38e81c9789986747921a0b93f16113ce284f3c79ea252aed9",
   "binaries": [
     "/usr/bin/qbittorrent"
   ],
